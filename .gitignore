@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# R
+.Rhistory
+.RData
+.Rapp.history
+.Rproj.user/
+*.Rproj
+
+# Tableau temp
+*.twbr
+*.twbx.bak
+Book*.twb.lock

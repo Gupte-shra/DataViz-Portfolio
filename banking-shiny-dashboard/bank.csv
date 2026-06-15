@@ -1,0 +1,11 @@
+Account,Product,Region,Revenue
+Wells Fargo,CDD,North,2000
+BECU,Mutual Fund,South,30000
+US Bank,SB,East,1000
+Homestreet,FBB,West,1000
+Bank of America,FBB,West,200
+Wells Fargo,CDD,North,200
+BECU,CDD,South,300
+Chase Bank,Mutual Fund,East,100
+US Bank,Mutual Fund,West,100
+Bank of America,Mutual Fund,West,200
